@@ -1,0 +1,22 @@
+# Required Python Libraries for Saudi Stock Trading Bot
+# ======================================================
+
+# Data Processing
+pandas>=2.0.0
+numpy>=1.24.0
+openpyxl>=3.1.0
+
+# Machine Learning
+scikit-learn>=1.3.0
+
+# Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Optional: For advanced features
+# plotly>=5.14.0
+# tensorflow>=2.12.0  # For deep learning models (future)
+# keras>=2.12.0       # For LSTM models (future)
+
+# Note: Install with --break-system-packages flag if needed
+# pip install -r requirements.txt --break-system-packages

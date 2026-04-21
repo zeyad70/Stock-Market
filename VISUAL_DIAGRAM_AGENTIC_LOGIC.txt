@@ -1,0 +1,325 @@
+# 🎨 Visual Diagram: Agentic Logic Flow
+
+## Complete Agent Decision Process
+
+```
+                        ╔════════════════════════════════╗
+                        ║   INTELLIGENT TRADING AGENT    ║
+                        ║        (The Brain)             ║
+                        ╚════════════════════════════════╝
+                                      │
+                                      │
+                    ╔═════════════════╧════════════════╗
+                    ║                                  ║
+                    ▼                                  ▼
+        ┌─────────────────────┐          ┌─────────────────────┐
+        │      MEMORY         │          │       TOOLS         │
+        │                     │          │                     │
+        │  • Recent Data      │          │  1️⃣ Data Loader    │
+        │  • Positions        │          │  2️⃣ ML Predictor   │
+        │  • Last Analysis    │          │  3️⃣ Indicators     │
+        │  • Cache            │          │  4️⃣ Multi-TF       │
+        └─────────────────────┘          │  5️⃣ Risk Manager   │
+                                         │  6️⃣ Trade Executor │
+                                         │  7️⃣ Performance    │
+                                         └─────────────────────┘
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+STAGE 1: OBSERVATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+                    ┌──────────────────────┐
+                    │  🔔 New Event        │
+                    │  "5min candle closed"│
+                    └──────────┬───────────┘
+                               │
+                               ▼
+                    ╔══════════════════════╗
+                    ║  DECISION POINT 1    ║
+                    ║  Need data update?   ║
+                    ╚══════════════════════╝
+                               │
+                ┌──────────────┴──────────────┐
+                │                             │
+                ▼                             ▼
+        [Data Age > 5min?]            [Data Fresh?]
+                │                             │
+            YES │                         NO  │
+                ▼                             ▼
+        ┌──────────────┐              ┌──────────────┐
+        │ 🔧 USE TOOL  │              │ 🧠 USE MEMORY│
+        │ Data Loader  │              │ Cached Data  │
+        └──────┬───────┘              └──────┬───────┘
+               │                             │
+               └──────────┬──────────────────┘
+                          ▼
+                   [Data Ready]
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+STAGE 2: ANALYSIS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+                    ┌──────────────────────┐
+                    │  📊 Analyze Stock    │
+                    └──────────┬───────────┘
+                               │
+                               ▼
+                    ╔══════════════════════╗
+                    ║  DECISION POINT 2    ║
+                    ║  Which method?       ║
+                    ╚══════════════════════╝
+                               │
+                ┌──────────────┴──────────────┐
+                │                             │
+                ▼                             ▼
+        [Data >= 100 candles?]        [Data < 100 candles?]
+                │                             │
+            YES │                         NO  │
+                ▼                             ▼
+        ┌──────────────┐              ┌──────────────┐
+        │ 🔧 USE TOOL  │              │ 🔧 USE TOOL  │
+        │ ML Predictor │              │ Indicators   │
+        │              │              │  Only        │
+        │ Confidence:  │              │              │
+        │   HIGH       │              │ Confidence:  │
+        └──────┬───────┘              │   MEDIUM     │
+               │                      └──────┬───────┘
+               │                             │
+               └──────────┬──────────────────┘
+                          ▼
+                   [Analysis Result]
+                          │
+                          ▼
+                    ╔══════════════════════╗
+                    ║  DECISION POINT 3    ║
+                    ║  Need confirmation?  ║
+                    ╚══════════════════════╝
+                               │
+                ┌──────────────┴──────────────┐
+                │                             │
+                ▼                             ▼
+        [Confidence < 70%?]          [Confidence >= 70%?]
+                │                             │
+            YES │                         NO  │
+                ▼                             ▼
+        ┌──────────────┐              ┌──────────────┐
+        │ 🔧 USE TOOL  │              │ 🧠 USE MEMORY│
+        │ Multi-TF     │              │ Single TF OK │
+        │ Analyzer     │              │              │
+        │              │              │              │
+        │ ⏰ 5min      │              └──────┬───────┘
+        │ ⏰ 15min     │                     │
+        │ ⏰ 1hour     │                     │
+        └──────┬───────┘                     │
+               │                             │
+               └──────────┬──────────────────┘
+                          ▼
+                   [Final Signal]
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+STAGE 3: DECISION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+                    ┌──────────────────────┐
+                    │  💡 Make Decision    │
+                    └──────────┬───────────┘
+                               │
+                               ▼
+                    ╔══════════════════════╗
+                    ║  DECISION POINT 4    ║
+                    ║  What action?        ║
+                    ╚══════════════════════╝
+                               │
+            ┌──────────────────┼──────────────────┐
+            │                  │                  │
+            ▼                  ▼                  ▼
+        [BUY Signal]      [SELL Signal]      [HOLD Signal]
+            │                  │                  │
+            │                  │              NO  │
+            ▼                  ▼                  ▼
+    ┌──────────────┐   ┌──────────────┐   ┌──────────────┐
+    │ 🔧 USE TOOL  │   │ 🔧 USE TOOL  │   │ 🧠 USE MEMORY│
+    │ Risk Manager │   │ Risk Manager │   │ Do Nothing   │
+    └──────┬───────┘   └──────┬───────┘   └──────────────┘
+           │                  │
+           ▼                  ▼
+    [Check Limits]     [Check Position]
+           │                  │
+     ┌─────┴─────┐      ┌─────┴─────┐
+     ▼           ▼      ▼           ▼
+ [Approved?] [Rejected] [Has      [No
+     │           │       Position?]  Position]
+ YES │       NO  │           │           │
+     ▼           ▼       YES │       NO  │
+Calculate    Skip         ▼           ▼
+Position     Trade    Continue   Skip Trade
+Size                  to Sell
+     │                   │
+     └────────┬──────────┘
+              ▼
+       [Trade Decision]
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+STAGE 4: EXECUTION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+                    ┌──────────────────────┐
+                    │  ⚡ Execute Trade    │
+                    └──────────┬───────────┘
+                               │
+                               ▼
+                    ╔══════════════════════╗
+                    ║  🔧 USE TOOL         ║
+                    ║  Trade Executor      ║
+                    ╚══════════════════════╝
+                               │
+                               ▼
+                    ┌──────────────────────┐
+                    │  Send Order to       │
+                    │  Exchange            │
+                    └──────────┬───────────┘
+                               │
+                ┌──────────────┴──────────────┐
+                │                             │
+                ▼                             ▼
+        [Order Filled]               [Order Rejected]
+                │                             │
+            SUCCESS                       FAILURE
+                │                             │
+                ▼                             ▼
+        ┌──────────────┐              ┌──────────────┐
+        │ 🔧 USE TOOL  │              │ 🧠 USE MEMORY│
+        │ Performance  │              │ Log Error    │
+        │ Analyzer     │              │              │
+        │              │              │ Retry?       │
+        │ • Update     │              └──────────────┘
+        │   Metrics    │
+        │ • Track Win  │
+        │ • Calculate  │
+        │   Profit     │
+        └──────┬───────┘
+               │
+               ▼
+        [Back to Stage 1]
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+DECISION SUMMARY
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+For a single trading decision:
+
+╔══════════════════╦══════════════╦═════════════════════════════╗
+║  Decision Point  ║  Question    ║  Tool or Memory?            ║
+╠══════════════════╬══════════════╬═════════════════════════════╣
+║  1. Data         ║ Need update? ║ 🔧 Tool: Data Loader        ║
+║                  ║              ║ 🧠 Memory: Cached           ║
+╠══════════════════╬══════════════╬═════════════════════════════╣
+║  2. Method       ║ Enough data? ║ 🔧 Tool: ML or Indicators   ║
+╠══════════════════╬══════════════╬═════════════════════════════╣
+║  3. Confirmation ║ Need more?   ║ 🔧 Tool: Multi-TF           ║
+║                  ║              ║ 🧠 Memory: Skip             ║
+╠══════════════════╬══════════════╬═════════════════════════════╣
+║  4. Risk         ║ Safe?        ║ 🔧 Tool: Risk Manager       ║
+║                  ║              ║    (ALWAYS)                 ║
+╠══════════════════╬══════════════╬═════════════════════════════╣
+║  5. Execution    ║ Execute?     ║ 🔧 Tool: Trade Executor     ║
+║                  ║              ║ 🧠 Memory: Skip (HOLD)      ║
+╠══════════════════╬══════════════╬═════════════════════════════╣
+║  6. Performance  ║ Record?      ║ 🔧 Tool: Analyzer           ║
+╚══════════════════╩══════════════╩═════════════════════════════╝
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+TOOL vs MEMORY: DECISION HEURISTICS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+WHEN TO USE TOOLS 🔧:
+┌────────────────────────────────────────────────────────────┐
+│  ✓ Need fresh data (time expired)                         │
+│  ✓ Need complex calculation (ML, multi-TF)                │
+│  ✓ Need execution (buy/sell orders)                       │
+│  ✓ Need safety check (risk management)                    │
+│  ✓ Need performance tracking (analytics)                  │
+└────────────────────────────────────────────────────────────┘
+
+WHEN TO USE MEMORY 🧠:
+┌────────────────────────────────────────────────────────────┐
+│  ✓ Data is fresh (within timeframe)                       │
+│  ✓ Signal is strong (no confirmation needed)              │
+│  ✓ Action is HOLD (no execution needed)                   │
+│  ✓ Tracking current state (positions, capital)            │
+│  ✓ Quick lookups (cached results)                         │
+└────────────────────────────────────────────────────────────┘
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+EXAMPLE: COMPLETE DECISION CYCLE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Time: 10:30:00 | Stock: Al Rajhi Bank | Strategy: Short-term
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+[10:30:00] 🔔 Event: New 5min candle closed
+              │
+              ▼
+[10:30:01] 🤔 Decision 1: Need data?
+              Last update: 5 min ago
+              ✓ YES → 🔧 Data Loader
+              Result: Loaded 150 candles
+              │
+              ▼
+[10:30:02] 🤔 Decision 2: Which method?
+              Candles: 150 (>= 100)
+              ✓ YES → 🔧 ML Predictor
+              Result: +0.34% prediction, LOW confidence
+              │
+              ▼
+[10:30:03] 🤔 Decision 3: Need confirmation?
+              Confidence: 0.34% (< 1%)
+              ✓ YES → 🔧 Multi-TF Analyzer
+              Result: 
+                5min:  BUY (60%)
+                15min: BUY (75%)
+                1hour: BUY (80%)
+              Combined: STRONG BUY (72%)
+              │
+              ▼
+[10:30:04] 🤔 Decision 4: Safe to trade?
+              Signal: BUY
+              ✓ ALWAYS → 🔧 Risk Manager
+              Result: APPROVED ✅
+                Capital: 95,000 SAR
+                Risk: 2% = 1,900 SAR
+                Position: 1,092 shares
+              │
+              ▼
+[10:30:05] ⚡ Execution
+              ✓ BUY → 🔧 Trade Executor
+              Result: ORDER FILLED
+                BUY 1,092 @ 87.20 SAR
+              │
+              ▼
+[10:30:06] 📊 Recording
+              ✓ ALWAYS → 🔧 Performance Analyzer
+              Result: Trade logged
+              
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+SUMMARY:
+  Total Time: 6 seconds
+  Tools Used: 5 (Data, ML, Multi-TF, Risk, Executor, Performance)
+  Memory Used: 1 (Position tracking)
+  Decision: BUY 1,092 shares @ 87.20 SAR
+  
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+
+              🧠 THIS IS HOW THE AGENT THINKS!
+                  
+             Smart, Efficient, Risk-Aware
+```
